@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2.3 (2026-12-04)
+
+* Declare compatibility with WordPress 7.2.
+
 ## 0.2.2 (2026-10-10)
 
 * Match the Reset button size and alignment to compact WordPress list-table controls
